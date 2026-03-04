@@ -106,6 +106,7 @@
 
 // checkAge(1)
 // checkAge(121)
+
 // ретерн не обовʼязково має щось повертати 
 // function checkCity(city) {
 //     if (city == "Kyiv") {
